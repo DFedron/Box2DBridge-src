@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\1\Desktop\huidong\UnityProject\Study\Box2D\box2d_unity\src\box2d_unity.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\1\Desktop\huidong\UnityProject\Study\Box2D\box2d_unity\src\box2d_unity.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\1\Desktop\huidong\UnityProject\Study\Box2D\box2d_unity\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1CD778EA-E4F9-3F62-833D-3D542D2B037C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7F69F792-56F0-33C5-88B2-039C23960C16}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

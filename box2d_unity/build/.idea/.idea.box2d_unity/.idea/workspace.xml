@@ -9,76 +9,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="717ab616-e373-430e-8730-cbb357a44ca6" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/Release/box2d.lib" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/Release/box2d.lib" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/aabb.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/aabb.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/arena_allocator.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/arena_allocator.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/array.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/array.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/bitset.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/bitset.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/body.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/body.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/broad_phase.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/broad_phase.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/constraint_graph.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/constraint_graph.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/contact.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/contact.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/contact_solver.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/contact_solver.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/core.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/core.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/distance.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/distance.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/distance_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/distance_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/dynamic_tree.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/dynamic_tree.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/geometry.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/geometry.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/hull.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/hull.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/id_pool.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/id_pool.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/island.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/island.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/manifold.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/manifold.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/math_functions.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/math_functions.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/motor_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/motor_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/mover.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/mover.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/physics_world.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/physics_world.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/prismatic_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/prismatic_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/revolute_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/revolute_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/sensor.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/sensor.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/shape.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/shape.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/solver.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/solver.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/solver_set.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/solver_set.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/table.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/table.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/timer.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/timer.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/types.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/types.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/weld_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/weld_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/wheel_joint.obj" beforeDir="false" afterPath="$PROJECT_DIR$/../box2d_build/src/box2d.dir/Release/wheel_joint.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/indexLayout.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/projectSettingsUpdater.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.box2d_unity/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ALL_BUILD.vcxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ALL_BUILD.vcxproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CMakeDetermineCompilerABI_C.bin" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CMakeDetermineCompilerABI_C.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CMakeDetermineCompilerABI_CXX.bin" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CMakeDetermineCompilerABI_CXX.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdC/CompilerIdC.exe" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdC/CompilerIdC.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdC/Debug/CMakeCCompilerId.obj" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdC/Debug/CMakeCCompilerId.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdCXX/CompilerIdCXX.exe" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdCXX/CompilerIdCXX.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdCXX/Debug/CMakeCXXCompilerId.obj" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/4.2.1/CompilerIdCXX/Debug/CMakeCXXCompilerId.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/CMakeConfigureLog.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/CMakeConfigureLog.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeFiles/generate.stamp.depend" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeFiles/generate.stamp.depend" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Release/box2d_unity.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Release/box2d_unity.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Release/box2d_unity.exp" beforeDir="false" afterPath="$PROJECT_DIR$/Release/box2d_unity.exp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Release/box2d_unity.lib" beforeDir="false" afterPath="$PROJECT_DIR$/Release/box2d_unity.lib" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ZERO_CHECK.vcxproj" beforeDir="false" afterPath="$PROJECT_DIR$/ZERO_CHECK.vcxproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/box2d_unity.dir/Release/box2d_unity.obj" beforeDir="false" afterPath="$PROJECT_DIR$/box2d_unity.dir/Release/box2d_unity.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/box2d_unity.dir/Release/box2d_unity.tlog/CustomBuild.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/box2d_unity.dir/Release/box2d_unity.tlog/CustomBuild.read.1.tlog" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/box2d_unity.vcxproj" beforeDir="false" afterPath="$PROJECT_DIR$/box2d_unity.vcxproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/x64/Release/ALL_BUILD/ALL_BUILD.tlog/CustomBuild.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/x64/Release/ALL_BUILD/ALL_BUILD.tlog/CustomBuild.read.1.tlog" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/x64/Release/ZERO_CHECK/ZERO_CHECK.tlog/CustomBuild.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/x64/Release/ZERO_CHECK/ZERO_CHECK.tlog/CustomBuild.read.1.tlog" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/box2d_unity.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../src/box2d_unity.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/box2d_unity.h" beforeDir="false" afterPath="$PROJECT_DIR$/../src/box2d_unity.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../unity_sample/Box2DUnitySample.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../unity_sample/Box2DUnitySample.cs" afterDir="false" />
-    </list>
+    <list default="true" id="717ab616-e373-430e-8730-cbb357a44ca6" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/../../box2d/include/box2d/collision.h" root0="FORCE_HIGHLIGHTING" />
@@ -308,7 +246,7 @@
       <workItem from="1768312997075" duration="154000" />
       <workItem from="1768313168245" duration="186000" />
       <workItem from="1768313401578" duration="2806000" />
-      <workItem from="1768667249953" duration="14499000" />
+      <workItem from="1768667249953" duration="15434000" />
     </task>
     <servers />
   </component>

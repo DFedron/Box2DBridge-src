@@ -458,7 +458,7 @@ int32_t b2uGetContactEvents(
         out.bodyB = (B2U_Body)bwB;
         out.normal = { e->normal.x, e->normal.y };
         out.point = { e->point.x, e->point.y };
-        out.separation = e->separation;
+        out.separation = 0.0f;
         out.type = B2U_ContactHit;
         out.sensorMask = sensorMask;
     }
